@@ -1,0 +1,197 @@
+*, 
+::after,
+::before {
+    box-sizing: border-box;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+    padding: 0;
+}
+
+@media(min-width: 320px) {
+    section {
+        margin-bottom: 34px;
+    }
+
+    .container {
+        padding: 0 20px;
+    }
+
+    .section-content {
+        display: grid;
+        gap: 24px;
+    }
+
+    .section-title {
+        font-weight: 400;
+        font-size: 28px;
+        line-height: 135%;
+        text-transform: uppercase;
+        color: #313131;
+    }
+
+    .section-image {
+        width: 335px;
+        max-width: 100%;
+        height: auto;
+        object-fit: cover;
+        mix-blend-mode: color-burn;
+    }
+
+    .section-title .accent-color {
+        color: #F54932;
+    }
+
+    .image-composition {
+        position: relative;
+        max-width: 335px;
+        width: 100%;
+    }
+
+    .image-composition::after {
+        content: '';
+        position: absolute;
+        bottom: -46px;
+        right: 0;
+        width: 166px;
+        height: 135px;
+        z-index: 2;
+        background-image: url('./images/hand.png');
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .paper {
+        position: relative;
+        z-index: 1;
+        width: 310px;
+        height: 287px;
+        background-image: url('./images/paper-bckg.png');
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .paper::after {
+        content: '';
+        position: absolute;
+        top: -10px;
+        right: -24px;
+        width: 85px;
+        height: 170px;
+        background-image: url('./images/10000-rub.png');
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .men {
+        position: absolute;
+        top: 24px;
+        left: 60px;
+        z-index: 2;
+        width: 240px;
+        height: 240px;
+        background-image: url('./images/men.png');
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .men::after {
+        content: '';
+        position: absolute;
+        bottom: -72px;
+        left: -80px;
+        z-index: -1;
+        width: 200px;
+        height: 173px;
+        background-image: url('./images/small-flash.png');
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .big-flash {
+        position: absolute;
+        z-index: 1;
+        top: -45px;
+        left: -18px;
+        width: 373px;
+        height: 242px;
+        background-image: url(./images/big-flash.png);
+        background-repeat: no-repeat;
+        background-size: contain;
+    }
+
+    .horse {
+        position: absolute;
+        z-index: 2;
+        bottom: -62px;
+        left: 55px;
+        width: 100px;
+        height: 105px;
+        background-image: url(./images/horse.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .bender-desks .section-title {
+        margin-bottom: 20px;
+    }
+
+    .bender-desks__information {
+        display: grid;
+        gap: 16px;
+    }
+
+    .item-information__title {
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 120%;
+        color: #313131;
+        opacity: 0.7;
+    }
+
+    .item-information {
+        display: grid;
+        gap: 12px;
+    }
+
+    .item-information:last-of-type {
+        margin-bottom: 40px;
+    }
+
+    .item-information:not(:last-of-type) {
+        padding-bottom: 16px;
+        border-bottom: 2px solid #d0d0d0;
+    }
+
+    .item-information__data {
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 120%;
+        color: #313131;
+    }
+
+    .old {
+        position: relative;
+        margin-right: 12px;
+    }
+
+    .old::before {
+        content: '';
+        position: absolute;
+        bottom: 10px;
+        left: 0;
+        width: 89px;
+        height: 2px;
+        background-color: #f54932;
+    }
+
+    .warning {
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 120%;
+        color: #3057a2;
+    }
+
+}
+
